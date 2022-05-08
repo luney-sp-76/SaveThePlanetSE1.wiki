@@ -3,7 +3,7 @@ Navigation:<br>
 This Page:**Game and Board Design**<br>
 [Home](Home)<br>
 
-[boardDesign](uploads/8520bbb3570df5582a4805cfe1609e56/boardDesign.png)
+![board design](https://user-images.githubusercontent.com/69307367/167305003-0404b99e-2003-473a-9e31-ed4300412a50.jpg)
 
 Complete Rule Book: [Rule_Book.docx](uploads/9e607e87c077becb40e17f51e4d90119/Rule_Book.docx)
 
