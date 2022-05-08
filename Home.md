@@ -1,10 +1,10 @@
 **Index** <br>
-1. [Requirements](Requirements)<br>
- 1i. [Functional Requirements](Requirements/Functional Requirements)<br>
- 1ii. [Non-Functional Requirements](Requirements/Non Functional Requirements)
-2. [Game and Board Design](Game/Game-and-Board-Design)<br>
-3. [Coding Standards](Coding Standards)
-4. [Use Cases](Use Cases)<br>
+[Requirements](Requirements)<br>
+[Functional Requirements](Functional Requirements)<br>
+[Non-Functional Requirements](Non Functional Requirements)<br>
+[Game and Board Design](Game/Game-and-Board-Design)<br>
+[Coding Standards](Coding Standards)
+[Use Cases](Use Cases)<br>
  4i. [Actors](Use Cases/Actors)<br>
  4ii. [Scenarios](Use Cases/Scenarios)<br>
 5. [Sequence Diagrams](Sequence Diagrams)<br>
