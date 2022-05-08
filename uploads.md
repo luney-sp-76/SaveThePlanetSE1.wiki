@@ -29,4 +29,5 @@
 ![PickACardSequenceDiagram](https://user-images.githubusercontent.com/69307367/167305316-591ca1a1-0777-44e8-a65e-dbc58233c4fd.jpg)
 <img width="518" alt="image" src="https://user-images.githubusercontent.com/69307367/167305324-f00193dd-5442-4ab5-9eec-207e3fea68a8.png">
 ![TradeSequenceDiagram](https://user-images.githubusercontent.com/69307367/167305342-3984612f-559b-4f71-b76b-fcc3bbdd05d0.jpg)
+![UML_Class_Diagram_DRAFT_6](https://user-images.githubusercontent.com/69307367/167306397-faca76dd-5e57-4ca5-bf25-3ddbd6d26a15.jpg)
 
