@@ -2,10 +2,6 @@ Navigation:<br>
 
 This Page:**Game and Board Design**<br>
 [Home](Home)<br>
-[1. Requirements](Requirements)<br>
-[3. Coding Standards](Coding Standards)<br>
-[4. Use Cases](Use Cases)<br>
-
 
 [boardDesign](uploads/8520bbb3570df5582a4805cfe1609e56/boardDesign.png)
 
@@ -165,15 +161,4 @@ If A player quits or the temperature is over 2.5° for 3 rounds the System will 
 
 
 
-
-
-
-
-
-
- 
-
 [Home](Home)<br>
-[1. Requirements](Requirements)<br>
-[3. Coding Standards](Coding Standards)<br>
-[4. Use Cases](Use Cases)
