@@ -1,17 +1,8 @@
 Navigation:<br>
 This page: **Functional Requirements**<br>
-This section:<br>
-[1. Requirements](Requirements)<br>
-[1ii. Non-Functional Requirements](Requirements/Non-Functional Requirements)<br><br>
+
 [Home](Home)<br>
-[2. Game and Board Design](Game/Game-and-Board-Design)\
-[3. Coding Standards](Coding Standards)\
-[4. Use Cases](Use Cases)\
-[5. Sequence Diagrams](Sequence Diagrams)\
-[6. UML Class Diagram](UML Class Diagram)\
-[7. README](https://gitlab2.eeecs.qub.ac.uk/CSC7083-2122/CSC7083-2122-G32/-/blob/main/README.md)\
-[8. Training + Useful Resources](Training + Useful Resources)\
-[9. Our Kanban Board](https://github.com/orgs/Save-The-Planet-Game/projects/1#column-18318107)
+
 
 ***Functional Requirements***
 (<em>Features are generally Functional Requirements</em>)<br>
